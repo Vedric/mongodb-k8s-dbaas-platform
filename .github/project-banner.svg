@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title">
+<title id="title">MongoForge — Self-service MongoDB on Kubernetes</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0b101e"/><stop offset="1" stop-color="#0b3028"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.25" fill="#8bf5a7" opacity=".28"/></pattern>
+</defs>
+<rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+<rect x="735" width="450" height="280" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<path stroke="#8bf5a7" stroke-width="4" d="M60 59h38"/>
+<text x="114" y="65" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#8bf5a7">02   /   DATABASE PLATFORM</text>
+<text x="56" y="151" font-size="74" font-weight="700" letter-spacing="-2" fill="#fafbff">MongoForge</text>
+<text x="60" y="211" font-size="25" fill="#d0dbe8">Self-service MongoDB on Kubernetes</text>
+</g>
+<g transform="translate(963 140)" color="#8bf5a7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><g transform="translate(0 -62)"><path fill="#0b3028" d="M-88 -10v35c0 31 176 31 176 0v-35"/><ellipse cy="-10" rx="88" ry="23" fill="#0b3028"/><circle cx="56" cy="21" r="3" fill="currentColor"/></g><g transform="translate(0 0)"><path fill="#0b3028" d="M-88 -10v35c0 31 176 31 176 0v-35"/><ellipse cy="-10" rx="88" ry="23" fill="#0b3028"/><circle cx="56" cy="21" r="3" fill="currentColor"/></g><g transform="translate(0 62)"><path fill="#0b3028" d="M-88 -10v35c0 31 176 31 176 0v-35"/><ellipse cy="-10" rx="88" ry="23" fill="#0b3028"/><circle cx="56" cy="21" r="3" fill="currentColor"/></g></g>
+</svg>
