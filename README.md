@@ -1,3 +1,5 @@
+![MongoForge — Self-service MongoDB on Kubernetes](.github/project-banner.svg)
+
 # MongoForge · Self-service MongoDB on Kubernetes
 
 [![Lint](https://github.com/Vedric/mongodb-k8s-dbaas-platform/actions/workflows/lint.yaml/badge.svg)](https://github.com/Vedric/mongodb-k8s-dbaas-platform/actions/workflows/lint.yaml) [![Tests](https://github.com/Vedric/mongodb-k8s-dbaas-platform/actions/workflows/test.yaml/badge.svg)](https://github.com/Vedric/mongodb-k8s-dbaas-platform/actions/workflows/test.yaml) [![Release](https://github.com/Vedric/mongodb-k8s-dbaas-platform/actions/workflows/release.yaml/badge.svg)](https://github.com/Vedric/mongodb-k8s-dbaas-platform/actions/workflows/release.yaml)
